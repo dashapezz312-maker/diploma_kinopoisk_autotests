@@ -16,17 +16,29 @@
 1. Клонируйте репозиторий:
 
 ```bash
-git clone <ССЫЛКА_НА_ВАШ_GITHUB>
+git clone https://github.com/dashapezz312-maker/diploma_kinopoisk_autotests.git
+cd diploma_kinopoisk_autotests
 ```
 
-cd diploma_kinopoisk_autotests
 2. Создайте и активируйте виртуальное окружение:
+
+```bash
 python -m venv venv
+```
+
 3. Установите зависимости:
+
+```bash
 pip install -r requirements.txt
+```
+
 4. Создайте файл .env в корне проекта и добавьте туда ваш токен от API ПоискКино:
+
+```env
 API_TOKEN=ваш_токен_из_телеграм_бота
 BASE_URL=<https://api.poiskkino.dev>
+```
+
 5. Для работы UI-тестов убедитесь, что в корне проекта лежит файл chromedriver.exe
 
 ## Запуск тестов
